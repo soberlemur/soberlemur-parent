@@ -95,7 +95,7 @@
         <hamcrest.version>3.0</hamcrest.version>
         <bouncycastle.version>1.87</bouncycastle.version>
         <assertj.version>3.27.7</assertj.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <jsonassert.version>1.5.3</jsonassert.version>
     </properties>
 
